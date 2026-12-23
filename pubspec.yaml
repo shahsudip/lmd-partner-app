@@ -1,0 +1,24 @@
+name: lmd_partner
+description: Last Minutes Deal partner app
+publish_to: none
+version: 1.0.1+2
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  google_sign_in: ^6.2.2
+  file_picker: ^8.1.7
+  url_launcher: ^6.3.1
+  flutter_secure_storage: ^9.2.4
+  image_picker: ^1.2.4
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0

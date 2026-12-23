@@ -1,0 +1,18 @@
+Flutter format: 11 files checked; no changes
+Flutter analyze: passed; no issues found
+Flutter tests: passed; 31/31
+  - API client: 7
+  - Secure draft store and logout cleanup: 5
+  - Validators: 8
+  - Widget, navigation, text scale, and responsive viewports: 11
+  - Responsive viewports: 8 sizes, 320x568 through 800x1280
+  - Increased text-scale login validation: passed at 1.8x
+  - API base path prefix regression: passed
+Mocked backend router tests: passed; 7/7
+Debug APK security-fix candidate build: passed; package com.twwios.lmdpartner.dev.lmd_partner, version 1.0.1+2; API_BASE not configured; installed
+Mi A3: candidate launched; home/login/empty validation/software keyboard inspected through Scrcpy; no credentials entered
+Mi A3 installed base.apk SHA-256: 545D8244390F76FA6BD6CE84ADA25B9DC3EF4AAA9C4EE55836BF256BBBCA60E3; matches security-fix candidate, not previously delivered APK
+Recent app-process log: no fatal exception, ANR, fatal signal, Flutter error, or unhandled-exception marker
+Physical camera/gallery/file picker, secure-storage restart recovery, and protected onboarding: not tested without an approved staging identity
+Live Partner API/authentication/upload/KYC/bank/MOU/approval/seller behavior: not tested; supplied URL is the live Customer API path, not confirmed Partner staging
+Production release: not approved
